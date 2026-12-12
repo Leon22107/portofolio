@@ -1,0 +1,14 @@
+/* experience */
+.eg{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:start}
+.xl{position:relative;display:grid;gap:16px;padding-left:28px}
+.xl::before{content:"";position:absolute;left:5px;top:12px;bottom:12px;width:2px;background:var(--ln)}
+.xc{position:relative;padding:22px 24px;background:var(--sf);border-radius:10px;box-shadow:var(--sh);border-left:3px solid var(--ln)}
+.xc.on{border-left-color:var(--ac)}
+.xc::before{content:"";position:absolute;left:-28px;top:26px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--ac)}
+.xc time{font-size:.8rem;color:var(--mu)}
+.xc h3{margin-top:2px}
+.xc .co{font-size:.9rem;color:var(--mu)}
+.xc ul{margin-top:12px;display:grid;gap:6px;font-size:.92rem;color:var(--mu)}
+.xc li{position:relative;padding-left:16px}
+.xc li::before{content:"";position:absolute;left:0;top:.8em;width:6px;height:1px;background:var(--mu)}
+.org{margin-top:24px;font-size:.9rem;color:var(--mu)}

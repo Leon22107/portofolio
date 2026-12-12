@@ -1,0 +1,9 @@
+// VIEW helper: membuat elemen dengan aman (selalu lewat textContent).
+export const $ = (selector) => document.querySelector(selector);
+
+export function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text != null) node.textContent = text;
+  return node;
+}

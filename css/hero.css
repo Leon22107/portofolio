@@ -1,0 +1,12 @@
+/* hero */
+.hero{padding:clamp(40px,7vw,88px) 0 clamp(48px,7vw,88px);background:radial-gradient(520px 380px at 92% 8%,var(--g1),transparent 70%),radial-gradient(460px 360px at 100% 40%,var(--g2),transparent 70%)}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero p.lead{margin-top:20px;max-width:46ch;font-size:var(--fs-lead);color:var(--mu)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:44px;max-width:420px}
+.stats div{padding:14px 10px;background:var(--acs);text-align:center}
+.stats b{display:block;font:600 1.35rem var(--hd)}
+.stats span{font-size:.78rem;color:var(--mu)}
+.pc{justify-self:end;width:100%;max-width:380px;padding:14px;background:var(--sf);border-radius:16px;box-shadow:var(--sh)}
+/* FOTO: ganti <div class="ph"> dengan <img class="ph" src="foto-anda.jpg" alt="Leonard Sutjiadi"> */
+.ph{display:grid;place-items:center;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:linear-gradient(160deg,var(--acs),var(--band));color:var(--ac);font:600 4rem var(--hd)}

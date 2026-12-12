@@ -1,0 +1,13 @@
+@media (max-width:900px){
+ .hg,.sg,.eg,.cc{grid-template-columns:1fr;gap:40px}
+ .pc{justify-self:start}
+ .abc{grid-template-columns:1fr;gap:28px}.abc .ph{max-width:240px}
+ .wg{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){.bar nav a:not(.btn){display:none}.bar{gap:14px}}
+@media (max-width:620px){
+ .wg,.pg{grid-template-columns:1fr}
+ .pk:nth-child(even){margin-top:0}
+ .cta-row .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

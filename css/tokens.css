@@ -1,0 +1,15 @@
+:root{--bg:#fff;--band:#eff0f4;--sf:#fff;--ink:#1b2540;--mu:#667086;--ln:#dfe2ea;--ac:#9b3df0;--onac:#fff;--acs:#f3e8fe;--g1:rgba(214,150,255,.32);--g2:rgba(150,240,210,.3);--sh:0 10px 36px rgba(27,37,64,.08);--hdr:rgba(255,255,255,.88);--navy:#16213e;color-scheme:light;
+/* ===== FONT GROUP (2/2): ubah font, ukuran, dan ketebalan di sini ===== */
+--hd:"Work Sans","Segoe UI",system-ui,sans-serif; /* font judul */
+--bd:"Work Sans","Segoe UI",system-ui,sans-serif; /* font teks */
+--fs-h1:clamp(2.3rem,5.4vw,3.8rem); /* ukuran judul utama (hero) */
+--fs-h2:clamp(1.6rem,3.4vw,2.25rem); /* ukuran judul section */
+--fs-h3:1.05rem; /* ukuran judul kartu dan timeline */
+--fs-lead:1.05rem; /* paragraf pembuka hero */
+--fs-body:1rem; /* teks biasa */
+--fw-heading:600; /* ketebalan judul */
+--fw-body:400; /* ketebalan teks */
+/* ===== END FONT GROUP ===== */
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1220;--band:#121730;--sf:#171c33;--ink:#eceffa;--mu:#9aa3bd;--ln:#2a3150;--ac:#b66cff;--onac:#14081f;--acs:#2a1d44;--g1:rgba(160,90,255,.2);--g2:rgba(60,200,160,.12);--sh:0 10px 36px rgba(0,0,0,.35);--hdr:rgba(14,18,32,.88);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1220;--band:#121730;--sf:#171c33;--ink:#eceffa;--mu:#9aa3bd;--ln:#2a3150;--ac:#b66cff;--onac:#14081f;--acs:#2a1d44;--g1:rgba(160,90,255,.2);--g2:rgba(60,200,160,.12);--sh:0 10px 36px rgba(0,0,0,.35);--hdr:rgba(14,18,32,.88);color-scheme:dark}
