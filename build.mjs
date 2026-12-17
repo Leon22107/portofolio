@@ -1,5 +1,3 @@
-// Menggabungkan css/, src/, dan data/projects.json menjadi SATU file: dist/index.html
-// (dipakai untuk publish sebagai artifact Claude; untuk GitHub Pages tidak wajib build).
 import { build } from 'esbuild';
 import fs from 'node:fs';
 
